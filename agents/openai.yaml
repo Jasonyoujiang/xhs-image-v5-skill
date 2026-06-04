@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书图文教程V5"
+  short_description: "从本地美食视频严格顺序生成小红书图文教程素材和成品图。"
+  default_prompt: "将当前文件夹中的视频按xhs-image-v5流程生成字幕、文字稿、文案、关键帧、封面、美食展示、步骤图和成品图。"
